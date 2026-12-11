@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kadapa Car Rentals World | Cars with Professional Driver & Outstation Cabs in Kadapa</title>
+  <meta name="description" content="Book reliable cars with a professional driver in Kadapa (300 km/day limit) for local trips, Railway Station & Bus Stand transfers, and outstation travel to Tirupati, Bengaluru, and Hyderabad." />
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              800: '#1e293b',
+              900: '#0f172a',
+              950: '#090d16',
+            },
+            amber: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-navy-950">
+
+  <!-- ===================================================================== -->
+  <!-- OWNER CONFIGURATION SCRIPT                                            -->
+  <!-- ===================================================================== -->
+  <script>
+    const RENTAL_CONFIG = {
+      brandName: "Kadapa Car Rentals World",
+      // 1. 12-digit WhatsApp number with country code (91 for India, no '+' sign)
+      ownerWhatsAppNumber: "918688587007",
+      // 2. Display & callback phone number shown in header/footer
+      displayPhone: "+91 86885 87007",
+      // 3. Owner Email ID for receiving lead alerts directly (via FormSubmit.co)
+      ownerEmail: "kadapacarrentalsworld@gmail.com",
+      // 4. Daily kilometer allowance included in per-day tariff
+      dailyKmLimit: 300,
+      // 5. Telegram Notification Settings (Bot: @Kadapacarrentals_bot)
+      telegramBotUsername: "Kadapacarrentals_bot",
+      telegramBotToken: "9245043229:AAFblw5-dGofjV_SysOwaqhk0afb7j7dqOY",
+      telegramChatId: "", // Automatically discovered & saved once you tap Start on @Kadapacarrentals_bot
+      // 6. Optional: Web3Forms Access Key (if you prefer Web3Forms over FormSubmit)
+      web3FormsAccessKey: ""
+    };
+  </script>
+
+  <!-- Top Pre-Launch / Booking Status Banner -->
+  <div class="bg-amber-500 text-navy-950 text-xs sm:text-sm font-semibold py-2 px-4 text-center">
+    <span>🚖 Kadapa Car Rentals World Direct Booking Desk Open — 300 km/Day Allowance • Instant Callback Confirmation</span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md border-b border-slate-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-10 h-10 rounded-xl bg-amber-500 text-navy-950 flex items-center justify-center shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 17h8M5 11l1.5-4.5A2 2 0 018.4 5h7.2a2 2 0 011.9 1.5L19 11m-14 0h14m-14 0v5a1 1 0 001 1h1a1 1 0 001-1v-1h8v1a1 1 0 001 1h1a1 1 0 001-1v-5M7.5 14h.01M16.5 14h.01" />
+          </svg>
+        </div>
+        <div>
+          <span id="headerBrandName" class="text-lg sm:text-xl font-extrabold tracking-tight block leading-none">Kadapa Car Rentals World</span>
+          <span class="text-[11px] text-amber-400 font-medium tracking-wider uppercase">Professional Driver Cabs</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#fleet" class="hover:text-amber-400 transition-colors">Daily Rates (300 km)</a>
+        <a href="#routes" class="hover:text-amber-400 transition-colors">Popular Routes</a>
+        <a href="#why-us" class="hover:text-amber-400 transition-colors">How It Works</a>
+        <a href="#booking-box" class="hover:text-amber-400 transition-colors">Get Quote</a>
+      </nav>
+
+      <!-- Header Direct Action Buttons -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a id="headerCallBtn" href="tel:+918688587007" class="hidden sm:inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-200 hover:text-white bg-slate-800 hover:bg-slate-700 px-3.5 py-2 rounded-xl transition-colors">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span id="headerPhoneText">+91 86885 87007</span>
+        </a>
+        <a href="#booking-box" class="bg-amber-500 hover:bg-amber-400 text-navy-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-md transition-all">
+          Book Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO SECTION & LIVE AVAILABILITY / QUOTE CHECKER                      -->
+  <!-- ===================================================================== -->
+  <section class="relative bg-navy-900 text-white overflow-hidden pt-8 pb-16 lg:pt-14 lg:pb-24">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-amber-500/15 via-navy-900 to-navy-950 pointer-events-none"></div>
+    
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        
+        <!-- Left Column: Value Proposition & Local Trust Highlights -->
+        <div class="lg:col-span-6 space-y-6 pt-2">
+          <div class="inline-flex items-center gap-2 bg-slate-800/80 border border-slate-700 rounded-full px-3.5 py-1.5 text-xs font-medium text-amber-400">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Serving Kadapa City, Railway Station & Outstation Routes
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+            Safe, Reliable Cars with <span class="text-amber-400">Professional Driver</span> in Kadapa
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl">
+            Skip the stress of driving. Hire clean, AC commercial cabs with verified local professional drivers for Kadapa city travel, Tirupati darshan, Bengaluru & Hyderabad airport drops, or family functions.
+          </p>
+
+          <!-- Key Trust Badges Grid -->
+          <div class="grid grid-cols-2 gap-3.5 pt-2">
+            <div class="bg-slate-800/60 border border-slate-700/80 rounded-2xl p-3.5 flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-sm font-bold text-white">24/7 Dispatch</h3>
+                <p class="text-xs text-slate-400 mt-0.5">On-time Railway & Bus Stand pickups</p>
+              </div>
+            </div>
+
+            <div class="bg-slate-800/60 border border-slate-700/80 rounded-2xl p-3.5 flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-sm font-bold text-white">Verified Drivers</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Experienced highway & ghat professional drivers</p>
+              </div>
+            </div>
+
+            <div class="bg-slate-800/60 border border-slate-700/80 rounded-2xl p-3.5 flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-sm font-bold text-white">300 km / Day Limit</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Day-to-day calendar package pricing</p>
+              </div>
+            </div>
+
+            <div class="bg-slate-800/60 border border-slate-700/80 rounded-2xl p-3.5 flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-purple-500/15 text-purple-400 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-sm font-bold text-white">Zero Hidden Fees</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Pay after trip confirmation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Quick Availability & Quote Checker Card -->
+        <div id="booking-box" class="lg:col-span-6 scroll-mt-24">
+          <div class="bg-white text-slate-800 rounded-3xl shadow-2xl border border-slate-200/80 p-6 sm:p-8">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
+              <div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-navy-900">Check Availability & Book</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Enter your mobile number — our Kadapa desk confirms immediately</p>
+              </div>
+              <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold px-3 py-1 rounded-full">
+                300 km / Day
+              </span>
+            </div>
+
+            <form id="rentalInquiryForm" class="space-y-4" novalidate>
+              <!-- Pickup Location Dropdown -->
+              <div>
+                <label for="pickupLocation" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                  Pickup Location in Kadapa
+                </label>
+                <div class="relative">
+                  <select id="pickupLocation" name="pickupLocation" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-800 focus:border-amber-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/20">
+                    <option value="Kadapa Railway Station">Kadapa Railway Station</option>
+                    <option value="APSRTC New Bus Stand (Nagarajupeta)">APSRTC New Bus Stand (Nagarajupeta)</option>
+                    <option value="Chinna Chowk / Nehru Nagar">Chinna Chowk / Nehru Nagar</option>
+                    <option value="Yerramukkapalli / Seven Roads Circle">Yerramukkapalli / Seven Roads Circle</option>
+                    <option value="Outstation - Tirupati / Bengaluru / Hyderabad / Overall India">Outstation - Tirupati / Bengaluru / Hyderabad / Overall India</option>
+                    <option value="Custom Address in Kadapa">Custom Address in Kadapa</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Optional Custom Address Input -->
+              <div id="customAddressWrapper" class="hidden">
+                <label for="customAddress" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                  Enter Street / Colony / Landmark
+                </label>
+                <input type="text" id="customAddress" placeholder="e.g., Prakash Nagar, Opp. Subbareddy Complex" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-800 focus:border-amber-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/20" />
+              </div>
+
+              <!-- From Date & To Date (Inclusive Day-to-Day Calculation) -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="pickupDate" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                    From Date
+                  </label>
+                  <input type="date" id="pickupDate" name="pickupDate" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-medium text-slate-800 focus:border-amber-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/20" />
+                </div>
+                <div>
+                  <label for="returnDate" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                    To Date
+                  </label>
+                  <input type="date" id="returnDate" name="returnDate" required class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-medium text-slate-800 focus:border-amber-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/20" />
+                </div>
+              </div>
+
+              <!-- Car Model Selector -->
+              <div>
+                <label for="carModel" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                  Select Car Model with Professional Driver (300 km/day)
+                </label>
+                <select id="carModel" name="carModel" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-800 focus:border-amber-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/20">
+                  <option value="hatchback" data-name="Hatchback (Swift / Celerio)" data-rate="1800">Hatchback — Swift / Celerio (₹1,800/day • 300 km)</option>
+                  <option value="sedan" data-name="Sedan (Dzire / Etios)" data-rate="2000" selected>Sedan — Dzire / Etios (₹2,000/day • 300 km)</option>
+                  <option value="ertiga" data-name="Compact SUV / MPV (Maruti Ertiga)" data-rate="2200">Compact SUV / MPV — Maruti Ertiga (₹2,200/day • 300 km)</option>
+                  <option value="crysta" data-name="Premium MPV (Innova Crysta)" data-rate="2500">Premium MPV — Innova Crysta (₹2,500/day • 300 km)</option>
+                  <option value="tempo" data-name="Tempo Traveller (12-Seater)" data-rate="5500">Tempo Traveller — 12-Seater (₹5,500/day • 300 km)</option>
+                </select>
+              </div>
+
+              <!-- Customer Mobile Number -->
+              <div>
+                <label for="customerMobile" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
+                  Your 10-Digit Mobile Number <span class="text-rose-500">*</span>
+                </label>
+                <div class="flex rounded-xl border border-slate-300 bg-slate-50 overflow-hidden focus-within:border-amber-500 focus-within:bg-white focus-within:ring-2 focus-within:ring-amber-500/20">
+                  <span class="inline-flex items-center px-3.5 bg-slate-200/70 text-slate-700 font-bold text-sm border-r border-slate-300">
+                    +91
+                  </span>
+                  <input type="tel" id="customerMobile" name="customerMobile" inputmode="numeric" maxlength="10" placeholder="Enter 10-digit mobile number" required class="w-full bg-transparent px-3.5 py-3 text-sm font-semibold text-slate-900 placeholder:text-slate-400 placeholder:font-normal focus:outline-none" />
+                </div>
+                <p id="mobileError" class="hidden text-xs font-semibold text-rose-600 mt-1.5">
+                  Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9.
+                </p>
+
+                <!-- Optional Follow-up Preference Checkbox -->
+                <label for="whatsappOptIn" class="mt-2.5 flex items-center gap-2.5 cursor-pointer select-none">
+                  <input type="checkbox" id="whatsappOptIn" name="whatsappOptIn" checked class="w-4 h-4 rounded border-slate-300 text-amber-500 focus:ring-amber-500 accent-amber-500 cursor-pointer" />
+                  <span class="text-xs text-slate-600 font-medium">
+                    You can also message me on WhatsApp at this number for trip updates
+                  </span>
+                </label>
+              </div>
+
+              <!-- Live Cost Estimator Box (Inclusive Day-to-Day Calculation) -->
+              <div class="rounded-2xl bg-navy-900 text-white p-4 sm:p-5 border border-slate-700">
+                <div class="flex items-center justify-between text-xs text-slate-400 mb-1">
+                  <span>Estimated Day-to-Day Package</span>
+                  <span id="estDaysBadge" class="bg-amber-500/20 text-amber-400 font-bold px-2.5 py-0.5 rounded-full">2 Days • 600 km</span>
+                </div>
+                <div class="flex items-baseline justify-between gap-2 mt-1">
+                  <div class="text-xs sm:text-sm text-slate-300">
+                    <span id="estCarName" class="font-semibold text-white">Sedan (Dzire / Etios)</span>
+                    <div class="text-xs text-slate-400 mt-0.5">
+                      ₹<span id="estRate">2,000</span>/day × <span id="estDays">2</span> day(s) (<span id="estKmLimit">600</span> km limit)
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <span class="text-2xl sm:text-3xl font-extrabold text-amber-400">₹<span id="estTotal">4,000</span></span>
+                    <span class="block text-[11px] text-slate-400">Excl. fuel/toll, parking & state tax</span>
+                  </div>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-800 text-[11px] text-slate-300 flex items-start gap-1.5">
+                  <svg class="w-4 h-4 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                  </svg>
+                  <span><strong>Calendar Day Billing (300 km/day):</strong> Both From Date & To Date are counted as full days. Your number stays private with Kadapa Car Rentals World.</span>
+                </div>
+              </div>
+
+              <!-- Primary Direct Booking Button + Optional WhatsApp Booking -->
+              <div class="space-y-2.5 pt-1">
+                <button type="submit" id="callbackSubmitBtn" class="w-full flex items-center justify-center gap-2.5 bg-amber-500 hover:bg-amber-400 active:scale-[0.99] text-navy-950 font-extrabold text-sm sm:text-base py-4 px-6 rounded-xl shadow-lg shadow-amber-500/25 transition-all cursor-pointer">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <span id="callbackBtnText">Confirm Booking Request</span>
+                </button>
+
+                <!-- Optional WhatsApp Booking Action -->
+                <button type="button" id="optionalWhatsAppBtn" class="w-full flex items-center justify-center gap-2 bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-800 border border-slate-200 hover:border-emerald-300 font-semibold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition-colors cursor-pointer">
+                  <svg class="w-4 h-4 text-emerald-600 fill-current" viewBox="0 0 24 24">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                  </svg>
+                  <span>Or Book via WhatsApp (Optional)</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Confirmation Receipt Box (Shown after submission) -->
+            <div id="confirmationBox" class="hidden mt-5 rounded-2xl bg-emerald-50 border border-emerald-200 p-5 text-emerald-950">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div class="flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="font-extrabold text-base text-emerald-900">Booking Request Received!</h3>
+                    <span id="receiptRefId" class="text-xs font-mono font-bold bg-white border border-emerald-300 px-2.5 py-0.5 rounded-lg text-emerald-800">REF: KDP-0000</span>
+                  </div>
+                  <p id="receiptSummary" class="text-xs sm:text-sm text-emerald-800 mt-1.5 leading-relaxed"></p>
+                  <div class="mt-3 flex flex-wrap items-center gap-3">
+                    <a href="tel:+918688587007" class="inline-flex items-center gap-1.5 text-xs font-bold bg-emerald-700 hover:bg-emerald-800 text-white px-3.5 py-2 rounded-lg transition-colors">
+                      Need Urgent Cab? Call +91 86885 87007
+                    </a>
+                    <button type="button" id="receiptWhatsAppBtn" class="inline-flex items-center gap-1.5 text-xs font-bold bg-white hover:bg-emerald-100 text-emerald-800 border border-emerald-300 px-3.5 py-2 rounded-lg transition-colors cursor-pointer">
+                      Send via WhatsApp &rarr;
+                    </button>
+                    <button type="button" id="resetFormBtn" class="inline-flex items-center text-xs font-semibold text-emerald-800 hover:text-emerald-950 px-2 py-2 cursor-pointer">
+                      Modify Trip Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FLEET & DAILY RATES SECTION                                           -->
+  <!-- ===================================================================== -->
+  <section id="fleet" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Transparent Day-to-Day Packages • 300 km/Day</span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-900 mt-2">
+          Cars with Professional Driver & Daily Rates
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-3">
+          All day-to-day packages include up to <strong>300 km/day</strong> with an experienced professional driver. Click <strong>Select Car</strong> to calculate your trip total immediately.
+        </p>
+      </div>
+
+      <!-- Fleet Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        
+        <!-- Card 1: Hatchback -->
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition-all overflow-hidden flex flex-col">
+          <div class="bg-gradient-to-br from-slate-100 to-slate-200/70 p-6 flex flex-col items-center justify-center relative">
+            <span class="absolute top-4 left-4 bg-white/90 text-slate-700 text-xs font-bold px-3 py-1 rounded-full shadow-xs">Budget City & Solo</span>
+            <svg class="w-40 h-24 text-navy-900 my-2" viewBox="0 0 200 100" fill="none">
+              <path d="M25 68h150c4 0 7-3 7-7v-8c0-4-2-7-6-8l-24-5-22-18c-3-3-7-4-11-4H62c-5 0-10 3-13 7L35 45l-12 4c-3 1-5 4-5 7v5c0 4 3 7 7 7z" fill="#1e293b"/>
+              <path d="M58 24h58l18 16H46l12-16z" fill="#94a3b8"/>
+              <circle cx="55" cy="70" r="14" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+              <circle cx="55" cy="70" r="5" fill="#e2e8f0"/>
+              <circle cx="145" cy="70" r="14" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+              <circle cx="145" cy="70" r="5" fill="#e2e8f0"/>
+            </svg>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="text-lg font-extrabold text-navy-900">Hatchback</h3>
+                  <p class="text-xs font-medium text-slate-500">Maruti Swift / Celerio or similar</p>
+                </div>
+                <div class="text-right">
+                  <span class="text-xl font-extrabold text-navy-900">₹1,800</span>
+                  <span class="block text-[11px] font-semibold text-amber-600">per day (300 km)</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 my-5 text-center">
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-navy-900">4 + 1</span>
+                  <span class="text-[11px] text-slate-500">Seats</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-navy-900">300 km</span>
+                  <span class="text-[11px] text-slate-500">Per Day</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-emerald-700">Full AC</span>
+                  <span class="text-[11px] text-slate-500">Climate</span>
+                </div>
+              </div>
+
+              <ul class="text-xs text-slate-600 space-y-2 mb-6">
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Up to 300 km/day running allowance
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Professional driver included (Bata ₹300/day outstation)
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Best for Kadapa local & railway transfers
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectCarModel('hatchback')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-amber-500 text-white hover:text-navy-950 font-bold text-sm transition-colors cursor-pointer">
+              Select Car &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2: Sedan (Most Popular) -->
+        <div class="bg-white rounded-3xl border-2 border-amber-500 shadow-lg hover:shadow-2xl transition-all overflow-hidden flex flex-col relative">
+          <div class="bg-amber-500 text-navy-950 text-[11px] font-extrabold uppercase tracking-wider text-center py-1">
+            Most Booked for Kadapa & Tirupati
+          </div>
+          <div class="bg-gradient-to-br from-amber-50 to-slate-100 p-6 flex flex-col items-center justify-center relative">
+            <span class="absolute top-4 left-4 bg-navy-900 text-white text-xs font-bold px-3 py-1 rounded-full">Comfort Sedan</span>
+            <svg class="w-44 h-24 text-navy-900 my-2" viewBox="0 0 220 100" fill="none">
+              <path d="M18 68h184c4 0 7-3 7-7v-7c0-4-3-7-7-8l-28-5-26-18c-4-3-8-4-13-4H74c-5 0-10 2-14 6L38 43l-18 5c-4 1-6 4-6 8v5c0 4 3 7 4 7z" fill="#0f172a"/>
+              <path d="M68 24h64l22 16H48l20-16z" fill="#cbd5e1"/>
+              <circle cx="56" cy="70" r="14" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+              <circle cx="56" cy="70" r="5" fill="#f8fafc"/>
+              <circle cx="164" cy="70" r="14" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+              <circle cx="164" cy="70" r="5" fill="#f8fafc"/>
+            </svg>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="text-lg font-extrabold text-navy-900">Sedan</h3>
+                  <p class="text-xs font-medium text-slate-500">Maruti Dzire / Toyota Etios</p>
+                </div>
+                <div class="text-right">
+                  <span class="text-xl font-extrabold text-navy-900">₹2,000</span>
+                  <span class="block text-[11px] font-semibold text-amber-600">per day (300 km)</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 my-5 text-center">
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-navy-900">4 + 1</span>
+                  <span class="text-[11px] text-slate-500">Seats</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-navy-900">300 km</span>
+                  <span class="text-[11px] text-slate-500">Per Day</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-emerald-700">Full AC</span>
+                  <span class="text-[11px] text-slate-500">Climate</span>
+                </div>
+              </div>
+
+              <ul class="text-xs text-slate-600 space-y-2 mb-6">
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Up to 300 km/day running allowance
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Professional driver included (Bata ₹350/day outstation)
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Ideal for business trips & Tirupati darshan
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectCarModel('sedan')" class="w-full py-3 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold text-sm shadow-md transition-colors cursor-pointer">
+              Select Car &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3: Compact SUV / MPV (Maruti Ertiga) -->
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition-all overflow-hidden flex flex-col">
+          <div class="bg-gradient-to-br from-slate-100 to-slate-200/70 p-6 flex flex-col items-center justify-center relative">
+            <span class="absolute top-4 left-4 bg-white/90 text-slate-700 text-xs font-bold px-3 py-1 rounded-full shadow-xs">7-Seater Family MPV</span>
+            <svg class="w-44 h-24 text-navy-900 my-2" viewBox="0 0 220 100" fill="none">
+              <path d="M18 68h184c4 0 7-3 7-7V45c0-4-2-8-6-10l-22-14c-3-2-7-3-11-3H54c-5 0-10 3-13 7L26 44l-10 4c-3 1-5 4-5 8v5c0 4 3 7 7 7z" fill="#1e293b"/>
+              <path d="M54 23h112l16 15H40l14-15z" fill="#94a3b8"/>
+              <circle cx="56" cy="70" r="14" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+              <circle cx="56" cy="70" r="5" fill="#e2e8f0"/>
+              <circle cx="164" cy="70" r="14" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+              <circle cx="164" cy="70" r="5" fill="#e2e8f0"/>
+            </svg>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="text-lg font-extrabold text-navy-900">Compact SUV / MPV</h3>
+                  <p class="text-xs font-medium text-slate-500">Maruti Ertiga / Rumion</p>
+                </div>
+                <div class="text-right">
+                  <span class="text-xl font-extrabold text-navy-900">₹2,200</span>
+                  <span class="block text-[11px] font-semibold text-amber-600">per day (300 km)</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 my-5 text-center">
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-navy-900">6 + 1</span>
+                  <span class="text-[11px] text-slate-500">Seats</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-navy-900">300 km</span>
+                  <span class="text-[11px] text-slate-500">Per Day</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-emerald-700">Dual AC</span>
+                  <span class="text-[11px] text-slate-500">Roof Vents</span>
+                </div>
+              </div>
+
+              <ul class="text-xs text-slate-600 space-y-2 mb-6">
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Up to 300 km/day running allowance
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Professional driver included (Bata ₹400/day outstation)
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Great for family pilgrimages (Tirupati/Srisailam)
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectCarModel('ertiga')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-amber-500 text-white hover:text-navy-950 font-bold text-sm transition-colors cursor-pointer">
+              Select Car &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 4: Premium MPV (Innova Crysta) -->
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition-all overflow-hidden flex flex-col">
+          <div class="bg-gradient-to-br from-slate-100 to-slate-200/70 p-6 flex flex-col items-center justify-center relative">
+            <span class="absolute top-4 left-4 bg-navy-900 text-amber-400 text-xs font-bold px-3 py-1 rounded-full">Executive Comfort</span>
+            <svg class="w-46 h-24 text-navy-900 my-2" viewBox="0 0 230 100" fill="none">
+              <path d="M16 68h198c4 0 7-3 7-7V43c0-4-2-8-6-10l-25-14c-4-2-8-3-12-3H54c-6 0-11 3-14 8L24 44l-11 4c-3 1-5 4-5 8v5c0 4 4 7 8 7z" fill="#0f172a"/>
+              <path d="M54 22h120l18 16H38l16-16z" fill="#cbd5e1"/>
+              <circle cx="58" cy="70" r="15" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+              <circle cx="58" cy="70" r="5" fill="#f8fafc"/>
+              <circle cx="172" cy="70" r="15" fill="#0f172a" stroke="#f59e0b" stroke-width="3"/>
+              <circle cx="172" cy="70" r="5" fill="#f8fafc"/>
+            </svg>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="text-lg font-extrabold text-navy-900">Premium MPV</h3>
+                  <p class="text-xs font-medium text-slate-500">Toyota Innova Crysta</p>
+                </div>
+                <div class="text-right">
+                  <span class="text-xl font-extrabold text-navy-900">₹2,500</span>
+                  <span class="block text-[11px] font-semibold text-amber-600">per day (300 km)</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 my-5 text-center">
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-navy-900">6/7 + 1</span>
+                  <span class="text-[11px] text-slate-500">Captain/Bench</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-navy-900">300 km</span>
+                  <span class="text-[11px] text-slate-500">Per Day</span>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  <span class="block text-xs font-bold text-emerald-700">Climate AC</span>
+                  <span class="text-[11px] text-slate-500">All Rows</span>
+                </div>
+              </div>
+
+              <ul class="text-xs text-slate-600 space-y-2 mb-6">
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Up to 300 km/day running allowance
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Senior highway professional driver (Bata ₹500/day)
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="text-emerald-600 font-bold">✓</span> Unmatched comfort for Bengaluru & Hyderabad
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectCarModel('crysta')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-amber-500 text-white hover:text-navy-950 font-bold text-sm transition-colors cursor-pointer">
+              Select Car &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 5: Tempo Traveller 12-Seater -->
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl transition-all overflow-hidden flex flex-col md:col-span-2 lg:col-span-2">
+          <div class="grid grid-cols-1 md:grid-cols-12 h-full">
+            <div class="md:col-span-5 bg-gradient-to-br from-navy-900 to-slate-800 p-6 flex flex-col items-center justify-center relative text-white">
+              <span class="absolute top-4 left-4 bg-amber-500 text-navy-950 text-xs font-extrabold px-3 py-1 rounded-full">Group & Wedding Travel</span>
+              <svg class="w-52 h-28 my-3" viewBox="0 0 250 110" fill="none">
+                <rect x="18" y="22" width="214" height="54" rx="12" fill="#f8fafc"/>
+                <path d="M195 22h25c7 0 12 5 12 12v22h-37V22z" fill="#cbd5e1"/>
+                <rect x="32" y="30" width="32" height="18" rx="3" fill="#1e293b"/>
+                <rect x="72" y="30" width="32" height="18" rx="3" fill="#1e293b"/>
+                <rect x="112" y="30" width="32" height="18" rx="3" fill="#1e293b"/>
+                <rect x="152" y="30" width="32" height="18" rx="3" fill="#1e293b"/>
+                <circle cx="62" cy="78" r="15" fill="#0f172a" stroke="#f59e0b" stroke-width="3.5"/>
+                <circle cx="62" cy="78" r="5" fill="#f8fafc"/>
+                <circle cx="188" cy="78" r="15" fill="#0f172a" stroke="#f59e0b" stroke-width="3.5"/>
+                <circle cx="188" cy="78" r="5" fill="#f8fafc"/>
+              </svg>
+              <p class="text-xs text-slate-300 text-center">Push-back seats & luggage carrier available</p>
+            </div>
+            <div class="md:col-span-7 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 class="text-xl font-extrabold text-navy-900">Tempo Traveller (12-Seater)</h3>
+                    <p class="text-xs font-medium text-slate-500">Force Traveller Push-Back AC</p>
+                  </div>
+                  <div class="text-right">
+                    <span class="text-2xl font-extrabold text-navy-900">₹5,500</span>
+                    <span class="block text-[11px] font-semibold text-amber-600">per day (300 km)</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2.5 my-5 text-center">
+                  <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+                    <span class="block text-xs font-bold text-navy-900">12 + 1</span>
+                    <span class="text-[11px] text-slate-500">Push-Back</span>
+                  </div>
+                  <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+                    <span class="block text-xs font-bold text-navy-900">300 km</span>
+                    <span class="text-[11px] text-slate-500">Per Day</span>
+                  </div>
+                  <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
+                    <span class="block text-xs font-bold text-emerald-700">Heavy AC</span>
+                    <span class="text-[11px] text-slate-500">Individual Vents</span>
+                  </div>
+                </div>
+
+                <ul class="text-xs text-slate-600 space-y-2 mb-6">
+                  <li class="flex items-center gap-2">
+                    <span class="text-emerald-600 font-bold">✓</span> Up to 300 km/day running allowance
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="text-emerald-600 font-bold">✓</span> Dedicated commercial hill-permit professional driver (Bata ₹600/day)
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="text-emerald-600 font-bold">✓</span> Best for wedding guests, Gandikota & Belum Caves group tours, and Tirupati packages
+                  </li>
+                </ul>
+              </div>
+
+              <button type="button" onclick="selectCarModel('tempo')" class="w-full py-3 px-4 rounded-xl bg-navy-900 hover:bg-amber-500 text-white hover:text-navy-950 font-bold text-sm transition-colors cursor-pointer">
+                Select Tempo Traveller &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- POPULAR KADAPA ROUTES & PACKAGES                                      -->
+  <!-- ===================================================================== -->
+  <section id="routes" class="py-16 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Local & Outstation</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Popular Routes from Kadapa</h2>
+        </div>
+        <p class="text-sm text-slate-600 max-w-md">
+          Tap any route below to pre-fill your pickup location and request an exact round-trip or drop quote.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div onclick="prefillRoute('Kadapa Railway Station', 'sedan')" class="group cursor-pointer rounded-2xl border border-slate-200 p-5 hover:border-amber-500 hover:shadow-md transition-all bg-slate-50/50">
+          <div class="text-xs font-bold text-amber-600 uppercase">Local Transfer</div>
+          <h3 class="font-bold text-navy-900 text-base mt-1 group-hover:text-amber-600 transition-colors">Kadapa Station & Bus Stand</h3>
+          <p class="text-xs text-slate-500 mt-2 leading-relaxed">24/7 punctual pickups from Kadapa Junction, APSRTC Bus Stand, Chinna Chowk & RIMS.</p>
+          <span class="inline-block mt-3 text-xs font-bold text-navy-900">Check Fare &rarr;</span>
+        </div>
+
+        <div onclick="prefillRoute('Outstation - Tirupati / Bengaluru / Hyderabad / Overall India', 'ertiga')" class="group cursor-pointer rounded-2xl border border-slate-200 p-5 hover:border-amber-500 hover:shadow-md transition-all bg-slate-50/50">
+          <div class="text-xs font-bold text-amber-600 uppercase">Pilgrimage & Airport</div>
+          <h3 class="font-bold text-navy-900 text-base mt-1 group-hover:text-amber-600 transition-colors">Kadapa &harr; Tirupati / Renigunta</h3>
+          <p class="text-xs text-slate-500 mt-2 leading-relaxed">Same-day Tirumala darshan packages or direct Renigunta Airport drop (~140 km, within 300 km/day).</p>
+          <span class="inline-block mt-3 text-xs font-bold text-navy-900">Check Fare &rarr;</span>
+        </div>
+
+        <div onclick="prefillRoute('Outstation - Tirupati / Bengaluru / Hyderabad / Overall India', 'crysta')" class="group cursor-pointer rounded-2xl border border-slate-200 p-5 hover:border-amber-500 hover:shadow-md transition-all bg-slate-50/50">
+          <div class="text-xs font-bold text-amber-600 uppercase">Metro Airport Drop</div>
+          <h3 class="font-bold text-navy-900 text-base mt-1 group-hover:text-amber-600 transition-colors">Kadapa &harr; Bengaluru / Hyderabad</h3>
+          <p class="text-xs text-slate-500 mt-2 leading-relaxed">Doorstep pickup in Kadapa to Kempegowda (BLR) or Rajiv Gandhi (HYD) International Airport.</p>
+          <span class="inline-block mt-3 text-xs font-bold text-navy-900">Check Fare &rarr;</span>
+        </div>
+
+        <div onclick="prefillRoute('Chinna Chowk / Nehru Nagar', 'tempo')" class="group cursor-pointer rounded-2xl border border-slate-200 p-5 hover:border-amber-500 hover:shadow-md transition-all bg-slate-50/50">
+          <div class="text-xs font-bold text-amber-600 uppercase">Weekend Sightseeing</div>
+          <h3 class="font-bold text-navy-900 text-base mt-1 group-hover:text-amber-600 transition-colors">Gandikota, Belum Caves & Ontimitta</h3>
+          <p class="text-xs text-slate-500 mt-2 leading-relaxed">Full-day Rayalaseema heritage circuit with experienced local professional drivers.</p>
+          <span class="inline-block mt-3 text-xs font-bold text-navy-900">Check Fare &rarr;</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- WHY CHOOSE US / HOW IT WORKS                                          -->
+  <!-- ===================================================================== -->
+  <section id="why-us" class="py-16 bg-navy-950 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Simple 3-Step Booking</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">How Car Booking Works</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-amber-500 text-navy-950 font-extrabold flex items-center justify-center text-lg mb-4">1</div>
+          <h3 class="font-bold text-lg">Choose Car & Dates</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">Select your Kadapa pickup point, From/To dates, and preferred car model (300 km/day limit) to view the day-to-day tariff.</p>
+        </div>
+
+        <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-amber-500 text-navy-950 font-extrabold flex items-center justify-center text-lg mb-4">2</div>
+          <h3 class="font-bold text-lg">Submit Mobile & Get Callback</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">Enter your 10-digit mobile number and click Confirm Booking Request. Our Kadapa dispatch team calls you within minutes to confirm availability.</p>
+        </div>
+
+        <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-amber-500 text-navy-950 font-extrabold flex items-center justify-center text-lg mb-4">3</div>
+          <h3 class="font-bold text-lg">Professional Driver Arrives on Time</h3>
+          <p class="text-sm text-slate-400 mt-2 leading-relaxed">Receive professional driver name, mobile number, and commercial yellow-plate vehicle details before pickup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER WITH KADAPA CONTACT & EMAIL SETUP GUIDE TRIGGER                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-navy-900 border-t border-slate-800 text-slate-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+        <div>
+          <span id="footerBrandName" class="text-xl font-extrabold text-white">Kadapa Car Rentals World</span>
+          <p class="text-xs sm:text-sm text-slate-400 mt-3 leading-relaxed">
+            Cars with professional driver & outstation cab booking portal serving YSR Kadapa District, Andhra Pradesh (300 km/day standard package).
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Kadapa Dispatch Office</h4>
+          <ul class="text-xs sm:text-sm space-y-2">
+            <li>📍 Near Chinna Chowk, Kadapa, AP 516001</li>
+            <li>📞 <a id="footerCallLink" href="tel:+918688587007" class="text-amber-400 hover:underline">+91 86885 87007</a></li>
+            <li>✉️ <a id="footerEmailLink" href="mailto:kadapacarrentalsworld@gmail.com" class="text-amber-400 hover:underline">kadapacarrentalsworld@gmail.com</a></li>
+            <li>✈️ Telegram Bot: <a href="https://t.me/Kadapacarrentals_bot" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline font-semibold">@Kadapacarrentals_bot</a></li>
+            <li>🕒 24 Hours / 7 Days Booking Desk</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Owner Alert & Hosting Setup</h4>
+          <p class="text-xs text-slate-400 mb-3">
+            Pre-linked with <strong class="text-slate-200">@Kadapacarrentals_bot</strong> & <strong class="text-slate-200">kadapacarrentalsworld@gmail.com</strong>. Test & link your Telegram chat ID in one click.
+          </p>
+          <button type="button" id="openSetupGuideBtn" class="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-amber-400 border border-slate-700 text-xs font-bold px-4 py-2.5 rounded-xl transition-colors cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            Telegram & Email Status
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+        <p>&copy; <span id="currentYear">2026</span> <span id="copyrightBrand">Kadapa Car Rentals World</span>. All rights reserved.</p>
+        <p>Commercial Car Rentals with Professional Driver • 300 km/day limit • Rates exclude toll, parking & interstate permit charges.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- OWNER EMAIL & TELEGRAM ACTIVATION GUIDE MODAL                         -->
+  <!-- ===================================================================== -->
+  <div id="setupGuideModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/80 backdrop-blur-xs p-4 overflow-y-auto">
+    <div class="bg-white text-slate-800 rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 my-8">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Free Dual-Alert Setup</span>
+          <h3 class="text-xl font-extrabold text-navy-900">Email & Telegram Notification Setup Guide</h3>
+        </div>
+        <button type="button" id="closeSetupGuideBtn" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <div class="space-y-4 mt-5 text-xs sm:text-sm text-slate-600 leading-relaxed max-h-[65vh] overflow-y-auto pr-1">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-emerald-950">
+          <p class="font-bold">Already Pre-Configured for Kadapa Car Rentals World:</p>
+          <ul class="list-disc list-inside mt-1 space-y-1 text-xs">
+            <li><strong>Telegram Bot:</strong> @Kadapacarrentals_bot (Token integrated)</li>
+            <li><strong>Notification Email:</strong> kadapacarrentalsworld@gmail.com</li>
+            <li><strong>WhatsApp Booking Number:</strong> +91 86885 87007</li>
+            <li><strong>Billing Mode:</strong> Inclusive Day-to-Day Calendar Days (300 km/day limit)</li>
+          </ul>
+        </div>
+
+        <div class="space-y-3">
+          <div class="border-2 border-amber-400 bg-amber-50/50 rounded-2xl p-4">
+            <h4 class="font-bold text-navy-900 text-sm">1. Link & Test Telegram Alerts (@Kadapacarrentals_bot)</h4>
+            <ol class="list-decimal list-inside mt-1.5 space-y-1">
+              <li>Open <a href="https://t.me/Kadapacarrentals_bot" target="_blank" rel="noopener noreferrer" class="text-amber-700 font-bold underline">t.me/Kadapacarrentals_bot</a> in Telegram and tap <strong>Start</strong> (or send <code class="bg-white px-1.5 py-0.5 rounded border border-amber-200 font-mono text-xs">/start</code>).</li>
+              <li>Click the button below—the page will automatically detect your Telegram Chat ID and send a test alert to your phone right now.</li>
+            </ol>
+            <div class="mt-3 flex flex-wrap items-center gap-3">
+              <button type="button" id="testLinkTelegramBtn" class="bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-xs transition-colors cursor-pointer">
+                Test & Link My Telegram
+              </button>
+              <span id="telegramStatusText" class="text-xs font-semibold text-slate-700"></span>
+            </div>
+          </div>
+
+          <div class="border border-slate-200 rounded-2xl p-4">
+            <h4 class="font-bold text-navy-900 text-sm">2. Activate Gmail Alerts (1-Minute One-Time Step)</h4>
+            <ol class="list-decimal list-inside mt-1 space-y-1">
+              <li>Host <code class="bg-slate-100 px-1.5 py-0.5 rounded font-mono text-xs">index.html</code> online (e.g., <strong>Netlify Drop</strong>, <strong>Vercel</strong>, or <strong>GitHub Pages</strong>) — local <code class="bg-slate-100 px-1.5 py-0.5 rounded font-mono text-xs">file://</code> previews are blocked by anti-spam filters.</li>
+              <li>Submit <strong>one test booking</strong> on your live URL.</li>
+              <li>Open <strong>kadapacarrentalsworld@gmail.com</strong> (check Spam too) and click <strong>Activate Form</strong> in the email from FormSubmit. Every future booking arrives immediately in Gmail!</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-slate-200 flex justify-end">
+        <button type="button" id="closeSetupGuideFooterBtn" class="bg-navy-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl cursor-pointer">
+          Got It
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Non-Blocking Toast Banner -->
+  <div id="toastBanner" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden bg-navy-900 text-white border border-amber-500/60 px-4 py-2.5 rounded-xl shadow-2xl text-xs sm:text-sm font-medium items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+    <span id="toastMessage">Car selected!</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION JAVASCRIPT LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    // Apply brand & contact settings from RENTAL_CONFIG
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("headerBrandName").textContent = RENTAL_CONFIG.brandName;
+      document.getElementById("footerBrandName").textContent = RENTAL_CONFIG.brandName;
+      document.getElementById("copyrightBrand").textContent = RENTAL_CONFIG.brandName;
+      document.getElementById("headerPhoneText").textContent = RENTAL_CONFIG.displayPhone;
+      document.getElementById("headerCallBtn").href = `tel:${RENTAL_CONFIG.displayPhone.replace(/\s+/g, '')}`;
+      document.getElementById("footerCallLink").textContent = RENTAL_CONFIG.displayPhone;
+      document.getElementById("footerCallLink").href = `tel:${RENTAL_CONFIG.displayPhone.replace(/\s+/g, '')}`;
+      document.getElementById("footerEmailLink").textContent = RENTAL_CONFIG.ownerEmail;
+      document.getElementById("footerEmailLink").href = `mailto:${RENTAL_CONFIG.ownerEmail}`;
+      document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+      initDatesAndEstimator();
+    });
+
+    // DOM Element References
+    const pickupLocationEl = document.getElementById("pickupLocation");
+    const customAddressWrapper = document.getElementById("customAddressWrapper");
+    const customAddressEl = document.getElementById("customAddress");
+    const pickupDateEl = document.getElementById("pickupDate");
+    const returnDateEl = document.getElementById("returnDate");
+    const carModelEl = document.getElementById("carModel");
+    const customerMobileEl = document.getElementById("customerMobile");
+    const whatsappOptInEl = document.getElementById("whatsappOptIn");
+    const mobileErrorEl = document.getElementById("mobileError");
+
+    const estCarNameEl = document.getElementById("estCarName");
+    const estRateEl = document.getElementById("estRate");
+    const estDaysEl = document.getElementById("estDays");
+    const estKmLimitEl = document.getElementById("estKmLimit");
+    const estDaysBadgeEl = document.getElementById("estDaysBadge");
+    const estTotalEl = document.getElementById("estTotal");
+
+    const formEl = document.getElementById("rentalInquiryForm");
+    const callbackSubmitBtn = document.getElementById("callbackSubmitBtn");
+    const callbackBtnText = document.getElementById("callbackBtnText");
+    const optionalWhatsAppBtn = document.getElementById("optionalWhatsAppBtn");
+
+    const confirmationBox = document.getElementById("confirmationBox");
+    const receiptRefId = document.getElementById("receiptRefId");
+    const receiptSummary = document.getElementById("receiptSummary");
+    const receiptWhatsAppBtn = document.getElementById("receiptWhatsAppBtn");
+    const resetFormBtn = document.getElementById("resetFormBtn");
+
+    // Helper: Format Date to YYYY-MM-DD in local timezone
+    function toLocalISODate(dateObj) {
+      const offset = dateObj.getTimezoneOffset();
+      const localDate = new Date(dateObj.getTime() - offset * 60 * 1000);
+      return localDate.toISOString().split("T")[0];
+    }
+
+    // Initialize default From Date (today) and To Date (tomorrow = 2 inclusive days)
+    function initDatesAndEstimator() {
+      const today = new Date();
+      const tomorrow = new Date(today);
+      tomorrow.setDate(today.getDate() + 1);
+
+      const todayStr = toLocalISODate(today);
+      const tomorrowStr = toLocalISODate(tomorrow);
+
+      pickupDateEl.min = todayStr;
+      pickupDateEl.value = todayStr;
+      returnDateEl.min = todayStr;
+      returnDateEl.value = tomorrowStr;
+
+      updateEstimate();
+    }
+
+    // Show or hide Custom Address field
+    pickupLocationEl.addEventListener("change", () => {
+      if (pickupLocationEl.value === "Custom Address in Kadapa") {
+        customAddressWrapper.classList.remove("hidden");
+        customAddressEl.focus();
+      } else {
+        customAddressWrapper.classList.add("hidden");
+      }
+    });
+
+    // Keep To Date >= From Date and recalculate inclusive calendar days
+    pickupDateEl.addEventListener("change", () => {
+      if (returnDateEl.value < pickupDateEl.value) {
+        returnDateEl.value = pickupDateEl.value;
+      }
+      returnDateEl.min = pickupDateEl.value;
+      updateEstimate();
+    });
+
+    returnDateEl.addEventListener("change", () => {
+      if (returnDateEl.value < pickupDateEl.value) {
+        returnDateEl.value = pickupDateEl.value;
+      }
+      updateEstimate();
+    });
+
+    carModelEl.addEventListener("change", updateEstimate);
+
+    // Strip non-digits from mobile input
+    customerMobileEl.addEventListener("input", () => {
+      customerMobileEl.value = customerMobileEl.value.replace(/\D/g, "").slice(0, 10);
+      if (customerMobileEl.value.length === 10) {
+        mobileErrorEl.classList.add("hidden");
+      }
+    });
+
+    // Inclusive Day-to-Day Calculation:
+    // e.g., 28th to 28th = 1 day; 28th to 29th = 2 days (Innova Crysta ₹2,500 * 2 = ₹5,000)
+    function getTripCalculation() {
+      const selectedOption = carModelEl.options[carModelEl.selectedIndex];
+      const carName = selectedOption.getAttribute("data-name");
+      const dailyRate = parseInt(selectedOption.getAttribute("data-rate"), 10);
+
+      let diffDays = 1;
+      if (pickupDateEl.value && returnDateEl.value) {
+        const [sY, sM, sD] = pickupDateEl.value.split("-").map(Number);
+        const [eY, eM, eD] = returnDateEl.value.split("-").map(Number);
+        const startUTC = Date.UTC(sY, sM - 1, sD);
+        const endUTC = Date.UTC(eY, eM - 1, eD);
+        const msPerDay = 1000 * 60 * 60 * 24;
+        const calendarDiff = Math.round((endUTC - startUTC) / msPerDay);
+        diffDays = Math.max(1, calendarDiff + 1);
+      }
+
+      const estimatedTotal = dailyRate * diffDays;
+      const totalKmLimit = RENTAL_CONFIG.dailyKmLimit * diffDays;
+      const pickupPoint =
+        pickupLocationEl.value === "Custom Address in Kadapa" && customAddressEl.value.trim()
+          ? `Kadapa (${customAddressEl.value.trim()})`
+          : pickupLocationEl.value;
+
+      return {
+        carKey: carModelEl.value,
+        carName,
+        dailyRate,
+        pickupDate: pickupDateEl.value,
+        returnDate: returnDateEl.value,
+        days: diffDays,
+        totalKmLimit,
+        estimatedTotal,
+        pickupPoint,
+        mobile: customerMobileEl.value.trim(),
+        allowWhatsAppFollowUp: whatsappOptInEl.checked
+      };
+    }
+
+    function updateEstimate() {
+      const calc = getTripCalculation();
+      estCarNameEl.textContent = calc.carName;
+      estRateEl.textContent = calc.dailyRate.toLocaleString("en-IN");
+      estDaysEl.textContent = calc.days;
+      estKmLimitEl.textContent = calc.totalKmLimit.toLocaleString("en-IN");
+      estDaysBadgeEl.textContent = `${calc.days} ${calc.days === 1 ? "Day" : "Days"} • ${calc.totalKmLimit} km`;
+      estTotalEl.textContent = calc.estimatedTotal.toLocaleString("en-IN");
+    }
+
+    // Validate 10-digit Indian mobile number
+    function validateMobile() {
+      const mobile = customerMobileEl.value.trim();
+      const isValid = /^[6-9]\d{9}$/.test(mobile);
+      if (!isValid) {
+        mobileErrorEl.classList.remove("hidden");
+        customerMobileEl.focus();
+      } else {
+        mobileErrorEl.classList.add("hidden");
+      }
+      return isValid;
+    }
+
+    // Build pre-filled WhatsApp URL for optional direct customer chat
+    function buildWhatsAppUrl(trip, refId = "") {
+      const lines = [
+        `*New Car Booking Inquiry — ${RENTAL_CONFIG.brandName}*`,
+        refId ? `Ref ID: ${refId}` : null,
+        `• *Car:* ${trip.carName} (with Professional Driver)`,
+        `• *Pickup:* ${trip.pickupPoint}`,
+        `• *Dates:* ${trip.pickupDate} to ${trip.returnDate} (${trip.days} ${trip.days === 1 ? "Day" : "Days"})`,
+        `• *Package Limit:* ${trip.totalKmLimit} km total (${RENTAL_CONFIG.dailyKmLimit} km/day)`,
+        `• *Est. Fare:* ₹${trip.estimatedTotal.toLocaleString("en-IN")} (₹${trip.dailyRate.toLocaleString("en-IN")}/day, excl. toll/parking)`,
+        `• *Customer Mobile:* +91 ${trip.mobile}`,
+        `\nPlease confirm availability and professional driver details.`
+      ].filter(Boolean);
+
+      return `https://wa.me/${RENTAL_CONFIG.ownerWhatsAppNumber}?text=${encodeURIComponent(lines.join("\n"))}`;
+    }
+
+    // Optional Customer-Initiated WhatsApp Button
+    optionalWhatsAppBtn.addEventListener("click", () => {
+      if (!validateMobile()) return;
+      const trip = getTripCalculation();
+      window.open(buildWhatsAppUrl(trip), "_blank", "noopener,noreferrer");
+    });
+
+    // Discover & cache Telegram Chat ID automatically from @Kadapacarrentals_bot updates
+    async function resolveTelegramChatId() {
+      if (RENTAL_CONFIG.telegramChatId) {
+        return String(RENTAL_CONFIG.telegramChatId).trim();
+      }
+
+      const cachedChatId = localStorage.getItem("kdp_telegram_chat_id");
+      if (cachedChatId) {
+        return cachedChatId;
+      }
+
+      if (!RENTAL_CONFIG.telegramBotToken) return "";
+
+      try {
+        const res = await fetch(`https://api.telegram.org/bot${encodeURIComponent(RENTAL_CONFIG.telegramBotToken)}/getUpdates`);
+        if (!res.ok) return "";
+        const data = await res.json();
+        if (data && data.ok && Array.isArray(data.result) && data.result.length > 0) {
+          for (let i = data.result.length - 1; i >= 0; i--) {
+            const update = data.result[i];
+            const chat =
+              (update.message && update.message.chat) ||
+              (update.edited_message && update.edited_message.chat) ||
+              (update.channel_post && update.channel_post.chat) ||
+              (update.my_chat_member && update.my_chat_member.chat);
+            if (chat && chat.id) {
+              const discoveredId = String(chat.id);
+              localStorage.setItem("kdp_telegram_chat_id", discoveredId);
+              return discoveredId;
+            }
+          }
+        }
+      } catch (err) {
+        console.warn("Telegram getUpdates discovery failed:", err);
+      }
+      return "";
+    }
+
+    // Automatic Background Telegram Push Alert to @Kadapacarrentals_bot
+    async function sendOwnerTelegramAlert(trip, refId, followUpPreference) {
+      if (!RENTAL_CONFIG.telegramBotToken) return false;
+      const chatId = await resolveTelegramChatId();
+      if (!chatId) return false;
+
+      const text =
+        `🚖 *${RENTAL_CONFIG.brandName} — New Booking (${refId})*\n` +
+        `📱 Customer: +91 ${trip.mobile} (${followUpPreference})\n` +
+        `🚗 Car: ${trip.carName} (with Professional Driver)\n` +
+        `📍 Pickup: ${trip.pickupPoint}\n` +
+        `📅 Dates: ${trip.pickupDate} to ${trip.returnDate} (${trip.days} ${trip.days === 1 ? "Day" : "Days"})\n` +
+        `🛣️ Limit: ${trip.totalKmLimit} km (${RENTAL_CONFIG.dailyKmLimit} km/day)\n` +
+        `💰 Est. Total: ₹${trip.estimatedTotal.toLocaleString("en-IN")} (excl. toll/parking)`;
+
+      try {
+        const res = await fetch(`https://api.telegram.org/bot${encodeURIComponent(RENTAL_CONFIG.telegramBotToken)}/sendMessage`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            chat_id: chatId,
+            text,
+            parse_mode: "Markdown"
+          })
+        });
+        return res.ok;
+      } catch (err) {
+        console.warn("Telegram push alert skipped:", err);
+        return false;
+      }
+    }
+
+    // Primary Submit Handler: Sends BOTH Email (kadapacarrentalsworld@gmail.com) & Telegram Push Alert
+    formEl.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!validateMobile()) return;
+
+      const trip = getTripCalculation();
+      const refId = `KDP-${Math.floor(1000 + Math.random() * 9000)}`;
+      const followUpPreference = trip.allowWhatsAppFollowUp
+        ? "Call or WhatsApp message allowed"
+        : "Phone call preferred";
+
+      callbackSubmitBtn.disabled = true;
+      callbackBtnText.textContent = "Confirming Booking Request...";
+
+      try {
+        const useWeb3Forms = Boolean(RENTAL_CONFIG.web3FormsAccessKey);
+        const endpoint = useWeb3Forms
+          ? "https://api.web3forms.com/submit"
+          : `https://formsubmit.co/ajax/${encodeURIComponent(RENTAL_CONFIG.ownerEmail)}`;
+
+        // Use FormData for FormSubmit.co (avoids CORS preflight blocks on static hosts)
+        let fetchOptions;
+        if (useWeb3Forms) {
+          fetchOptions = {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify({
+              access_key: RENTAL_CONFIG.web3FormsAccessKey,
+              subject: `New Car Booking (${refId}): ${trip.carName} - +91 ${trip.mobile}`,
+              from_name: `${RENTAL_CONFIG.brandName} Website`,
+              Reference_ID: refId,
+              Customer_Mobile: `+91 ${trip.mobile}`,
+              Follow_Up_Preference: followUpPreference,
+              Car_Model: `${trip.carName} (with Professional Driver)`,
+              Pickup_Location: trip.pickupPoint,
+              From_Date: trip.pickupDate,
+              To_Date: trip.returnDate,
+              Total_Days: `${trip.days} Day(s) (Inclusive)`,
+              Package_Km_Limit: `${trip.totalKmLimit} km (${RENTAL_CONFIG.dailyKmLimit} km/day)`,
+              Estimated_Fare: `₹${trip.estimatedTotal.toLocaleString("en-IN")} (excl. toll/parking)`
+            })
+          };
+        } else {
+          const formData = new FormData();
+          formData.append("_subject", `New Car Booking (${refId}): ${trip.carName} - +91 ${trip.mobile}`);
+          formData.append("_template", "table");
+          formData.append("_captcha", "false");
+          formData.append("Reference_ID", refId);
+          formData.append("Customer_Mobile", `+91 ${trip.mobile}`);
+          formData.append("Follow_Up_Preference", followUpPreference);
+          formData.append("Car_Model", `${trip.carName} (with Professional Driver)`);
+          formData.append("Pickup_Location", trip.pickupPoint);
+          formData.append("From_Date", trip.pickupDate);
+          formData.append("To_Date", trip.returnDate);
+          formData.append("Total_Days", `${trip.days} Day(s) (Inclusive)`);
+          formData.append("Package_Km_Limit", `${trip.totalKmLimit} km (${RENTAL_CONFIG.dailyKmLimit} km/day)`);
+          formData.append("Estimated_Fare", `₹${trip.estimatedTotal.toLocaleString("en-IN")} (excl. toll/parking)`);
+
+          fetchOptions = {
+            method: "POST",
+            headers: { "Accept": "application/json" },
+            body: formData
+          };
+        }
+
+        // Fire Email notification and automatic Telegram push alert in parallel
+        const [emailRes] = await Promise.all([
+          fetch(endpoint, fetchOptions),
+          sendOwnerTelegramAlert(trip, refId, followUpPreference)
+        ]);
+
+        if (!emailRes.ok) {
+          throw new Error("Email notification request failed");
+        }
+
+        // Display On-Screen Booking Confirmation Receipt
+        receiptRefId.textContent = `REF: ${refId}`;
+        receiptSummary.innerHTML = `Thank you! Your booking request for <strong>${trip.carName}</strong> with a professional driver (${trip.days} ${trip.days === 1 ? "day" : "days"}, ${trip.totalKmLimit} km limit) from <strong>${trip.pickupPoint}</strong> (${trip.pickupDate} to ${trip.returnDate}, Est. <strong>₹${trip.estimatedTotal.toLocaleString("en-IN")}</strong>) has been sent to <strong>${RENTAL_CONFIG.brandName}</strong>. Our team will reach out to <strong>+91 ${trip.mobile}</strong> shortly.`;
+        receiptWhatsAppBtn.onclick = () => {
+          window.open(buildWhatsAppUrl(trip, refId), "_blank", "noopener,noreferrer");
+        };
+
+        confirmationBox.classList.remove("hidden");
+        confirmationBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        showToast("Booking request sent! Our Kadapa team will contact you shortly.");
+      } catch (error) {
+        receiptRefId.textContent = `REF: ${refId}`;
+        receiptSummary.innerHTML = `Your trip details for <strong>${trip.carName}</strong> (${trip.pickupDate} to ${trip.returnDate}, ${trip.days} ${trip.days === 1 ? "day" : "days"}, Est. <strong>₹${trip.estimatedTotal.toLocaleString("en-IN")}</strong>) are ready. Please check your internet connection and retry, or call/WhatsApp our Kadapa desk directly at <strong>${RENTAL_CONFIG.displayPhone}</strong>.`;
+        receiptWhatsAppBtn.onclick = () => {
+          window.open(buildWhatsAppUrl(trip, refId), "_blank", "noopener,noreferrer");
+        };
+        confirmationBox.classList.remove("hidden");
+        showToast("Network issue—please retry or call +91 86885 87007.");
+      } finally {
+        callbackSubmitBtn.disabled = false;
+        callbackBtnText.textContent = "Confirm Booking Request";
+      }
+    });
+
+    resetFormBtn.addEventListener("click", () => {
+      confirmationBox.classList.add("hidden");
+      customerMobileEl.focus();
+    });
+
+    // Fleet Card "Select Car" Handler
+    function selectCarModel(carKey) {
+      carModelEl.value = carKey;
+      updateEstimate();
+      const bookingBox = document.getElementById("booking-box");
+      bookingBox.scrollIntoView({ behavior: "smooth", block: "start" });
+      const selectedName = carModelEl.options[carModelEl.selectedIndex].getAttribute("data-name");
+      showToast(`Selected: ${selectedName} (300 km/day)`);
+      setTimeout(() => customerMobileEl.focus(), 500);
+    }
+
+    // Popular Route Card Pre-fill Handler
+    function prefillRoute(locationValue, carKey) {
+      pickupLocationEl.value = locationValue;
+      customAddressWrapper.classList.add("hidden");
+      carModelEl.value = carKey;
+      updateEstimate();
+      document.getElementById("booking-box").scrollIntoView({ behavior: "smooth", block: "start" });
+      showToast(`Route selected: ${locationValue}`);
+    }
+
+    // Toast Notification Helper
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById("toastBanner");
+      document.getElementById("toastMessage").textContent = msg;
+      toast.classList.remove("hidden");
+      toast.classList.add("flex");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("flex");
+      }, 3000);
+    }
+
+    // Owner Setup Guide Modal Controls
+    const setupModal = document.getElementById("setupGuideModal");
+    const telegramStatusText = document.getElementById("telegramStatusText");
+    const testLinkTelegramBtn = document.getElementById("testLinkTelegramBtn");
+
+    function refreshTelegramStatusLabel() {
+      const savedId = RENTAL_CONFIG.telegramChatId || localStorage.getItem("kdp_telegram_chat_id");
+      if (savedId) {
+        telegramStatusText.textContent = `Linked (Chat ID: ${savedId})`;
+        telegramStatusText.className = "text-xs font-bold text-emerald-700";
+      } else {
+        telegramStatusText.textContent = "Not linked yet — tap Start on @Kadapacarrentals_bot first";
+        telegramStatusText.className = "text-xs font-semibold text-amber-700";
+      }
+    }
+
+    document.getElementById("openSetupGuideBtn").addEventListener("click", () => {
+      refreshTelegramStatusLabel();
+      setupModal.classList.remove("hidden");
+      setupModal.classList.add("flex");
+    });
+
+    testLinkTelegramBtn.addEventListener("click", async () => {
+      testLinkTelegramBtn.disabled = true;
+      testLinkTelegramBtn.textContent = "Checking & Sending Test...";
+      localStorage.removeItem("kdp_telegram_chat_id");
+
+      const chatId = await resolveTelegramChatId();
+      if (!chatId) {
+        telegramStatusText.textContent = "No chat found yet. Open t.me/Kadapacarrentals_bot, tap Start, and click again.";
+        telegramStatusText.className = "text-xs font-bold text-rose-600";
+        testLinkTelegramBtn.disabled = false;
+        testLinkTelegramBtn.textContent = "Test & Link My Telegram";
+        return;
+      }
+
+      try {
+        const testMsg =
+          `✅ *Telegram Connected — ${RENTAL_CONFIG.brandName}*\n` +
+          `Your Telegram (Chat ID: \`${chatId}\`) is now linked to *@${RENTAL_CONFIG.telegramBotUsername}*.\n` +
+          `All new customer car bookings will appear here instantly!`;
+
+        const res = await fetch(`https://api.telegram.org/bot${encodeURIComponent(RENTAL_CONFIG.telegramBotToken)}/sendMessage`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            chat_id: chatId,
+            text: testMsg,
+            parse_mode: "Markdown"
+          })
+        });
+
+        if (res.ok) {
+          telegramStatusText.textContent = `Connected! Test alert sent to Chat ID ${chatId}`;
+          telegramStatusText.className = "text-xs font-bold text-emerald-700";
+          showToast("Test alert sent to your Telegram!");
+        } else {
+          throw new Error("Telegram sendMessage failed");
+        }
+      } catch (err) {
+        telegramStatusText.textContent = "Error sending test message. Please verify your internet connection.";
+        telegramStatusText.className = "text-xs font-bold text-rose-600";
+      } finally {
+        testLinkTelegramBtn.disabled = false;
+        testLinkTelegramBtn.textContent = "Test & Link My Telegram";
+      }
+    });
+
+    const closeSetupModal = () => {
+      setupModal.classList.add("hidden");
+      setupModal.classList.remove("flex");
+    };
+    document.getElementById("closeSetupGuideBtn").addEventListener("click", closeSetupModal);
+    document.getElementById("closeSetupGuideFooterBtn").addEventListener("click", closeSetupModal);
+    setupModal.addEventListener("click", (e) => {
+      if (e.target === setupModal) closeSetupModal();
+    });
+  </script>
+</body>
+</html>
